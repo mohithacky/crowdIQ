@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "404773816857",
+    "project_id": "smartcrowd-82992",
+    "storage_bucket": "smartcrowd-82992.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:404773816857:android:5cc9bb81ea823b74bf7888",
+        "android_client_info": {
+          "package_name": "com.example.exp6"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWq7Ynr_M4RBPtHsQYpOWJiMFExSVbz-o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
