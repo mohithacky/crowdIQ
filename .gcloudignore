@@ -1,0 +1,12 @@
+# Ignore unnecessary files
+.git
+.gitignore
+node_modules
+build/
+.gradle/
+android/
+ios/
+linux/
+macos/
+windows/
+test/
